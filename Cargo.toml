@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/longitx-core", "crates/longitx-py"]
+resolver = "2"

@@ -1,0 +1,72 @@
+site_name: longitx
+site_description: Python + Rust longitudinal bulk RNA-seq trajectory/timecourse analysis
+site_url: https://longitx.github.io/longitx/
+repo_url: https://github.com/longitx/longitx
+repo_name: longitx
+use_directory_urls: false
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+  - tables
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Installation: getting-started/installation.md
+      - Formatting Input Data: getting-started/input-formatting.md
+  - Tutorials:
+      - Raw Reads to longitx (kallisto / Salmon): tutorials/raw-reads-to-longitx.md
+      - Real-World Use Case (GSE41834): tutorials/gse41834-use-case.md
+      - Replicated Bacterial Use Case (GSE189556): tutorials/gse189556-use-case.md
+      - Expression Profiling & Clustering: tutorials/clustering-and-pattern-profiling.md
+      - Covariates & Dual-Contrast: tutorials/covariates-and-dual-contrast.md
+      - Python API & Output Bundles: tutorials/python-api-and-bundles.md
+  - Methods & Tradeoffs:
+      - Statistical Methods & Guardrails: methods/statistical-methods.md
+      - Use Cases & Package Comparisons: methods/use-cases-and-comparisons.md
+  - Reference:
+      - CLI Reference: reference/cli.md
+      - AnnData Schema Contract: data_schema.md
+      - Parity & Benchmark Matrix: parity_test_matrix.md

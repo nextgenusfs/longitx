@@ -1,0 +1,16 @@
+[package]
+name = "longitx-py"
+version = "0.1.0"
+edition = "2021"
+description = "Thin PyO3 adapter exposing longitx-core to Python"
+
+[lib]
+name = "_core"
+crate-type = ["cdylib"]
+test = false
+doctest = false
+
+[dependencies]
+longitx-core = { path = "../longitx-core" }
+pyo3 = { version = "0.22", features = ["extension-module"] }
+numpy = "0.22"

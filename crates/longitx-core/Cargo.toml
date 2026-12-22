@@ -1,0 +1,20 @@
+[package]
+name = "longitx-core"
+version = "0.1.0"
+edition = "2021"
+description = "Interpreter-independent Rust core for longitx longitudinal bulk RNA-seq analysis"
+
+[lib]
+name = "longitx_core"
+crate-type = ["rlib"]
+
+[dependencies]
+faer = { version = "=0.19.4", default-features = false, features = ["std", "rayon"] }
+rayon = "1.10"
+rand = "0.8"
+rand_chacha = "0.3"
+statrs = "0.18"
+thiserror = "1.0"
+
+[dev-dependencies]
+rand_distr = "0.4"
