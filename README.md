@@ -1,5 +1,7 @@
 # longitx
 
+*Pronounced **"lon-jih-TEX"** (`/ˌlɒndʒɪˈtɛks/`) — short for **longi**tudinal **tx** (transcriptomics).*
+
 `longitx` is a general-purpose Python (`AnnData`) + Rust (`PyO3`, `maturin`, `faer`, `rayon`) package for longitudinal bulk RNA-seq. It compares gene and pathway trajectories across experimental conditions or groups—adapting flexibly across unreplicated exploratory `1 v 1` comparisons (fixed-effects + EB for hypothesis generation), unbalanced `1 v 2+`, small-$n$ duplicates (`2 v 2+`), and large repeated-measures cohorts (`n >= 3` to `50+`/group)—with fully user-customizable sample-level covariates.
 
 ## Architecture
